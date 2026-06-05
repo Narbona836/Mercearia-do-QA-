@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercearia do QA | Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <a class="brand-inline" href="dashboard.html" aria-label="Mercearia do QA">
+      <span class="brand-mark small">QA</span>
+      <span>Mercearia do QA</span>
+    </a>
+    <nav class="top-actions" aria-label="Navegação principal">
+      <a class="ghost-button" href="carrinho.html">Carrinho <span id="cartCount">0</span></a>
+      <a class="ghost-button" href="index.html">Sair</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="dashboard-title">
+      <h1>Bem vindos à Mercearia do QA</h1>
+      <p>Produtos alimentícios separados por seção.</p>
+    </section>
+
+    <div id="productSections" class="sections-stack" aria-live="polite"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
