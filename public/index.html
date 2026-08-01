@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercearia do QA | Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-page">
+  <main class="login-shell" aria-label="Login da Mercearia do QA">
+    <section class="login-panel">
+      <div class="brand-block">
+        <span class="brand-mark">QA</span>
+        <div>
+          <h1>Mercearia do QA</h1>
+          <p>Entre para montar sua compra.</p>
+        </div>
+      </div>
+
+      <form id="loginForm" class="login-form" novalidate>
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" placeholder="seuemail@gmail.com" autocomplete="email" required>
+
+        <label for="password">Senha</label>
+        <input id="password" name="password" type="password" placeholder="Digite sua senha" autocomplete="current-password" aria-describedby="passwordHint" required>
+        <p id="passwordHint" class="password-hint">A senha deve conter pelo menos uma letra e um numero</p>
+
+        <label class="save-contact">
+          <input id="saveContact" name="saveContact" type="checkbox">
+          <span>Salvar contato</span>
+        </label>
+
+        <p id="loginError" class="error-message" role="alert" aria-live="polite"></p>
+
+        <button type="submit" class="primary-button">Entrar</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

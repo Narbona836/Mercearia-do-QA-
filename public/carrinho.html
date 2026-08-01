@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercearia do QA | Carrinho</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <a class="brand-inline" href="dashboard.html" aria-label="Mercearia do QA">
+      <span class="brand-mark small">QA</span>
+      <span>Mercearia do QA</span>
+    </a>
+    <nav class="top-actions" aria-label="Navegação principal">
+      <a class="ghost-button" href="dashboard.html">Dashboard</a>
+      <a class="ghost-button" href="index.html">Sair</a>
+    </nav>
+  </header>
+
+  <main class="page-shell cart-page">
+    <section class="dashboard-title">
+      <h1>Carrinho</h1>
+      <p>Produtos selecionados para a compra.</p>
+    </section>
+
+    <section class="cart-panel" aria-label="Produtos no carrinho">
+      <div id="cartItems" class="cart-list"></div>
+      <p id="emptyCartMessage" class="empty-message">Nenhum produto no carrinho.</p>
+
+      <div class="cart-actions">
+        <button id="finishPurchase" class="primary-button" type="button">Finalizar compra</button>
+        <div class="cart-total" aria-live="polite">
+          <span>Total</span>
+          <strong id="cartTotal">R$ 0,00</strong>
+        </div>
+        <a class="secondary-button" href="dashboard.html">Voltar as compras</a>
+        <div class="cart-total cart-discount-total" aria-live="polite">
+          <span>Valor com Desconto</span>
+          <strong id="cartDiscountTotal">R$ 0,00</strong>
+        </div>
+        <button id="returnProducts" class="danger-button" type="button">Devolver produtos</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

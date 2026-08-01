@@ -1,284 +1,122 @@
-# 🛒 Mercearia do QA
+# 🛒 Mercearia do QA — Full-Stack (Front-end original + Back-end Node.js/Express)
 
-> **Projeto desenvolvido com apoio integral de Inteligência Artificial (Codex) com o objetivo de aprimorar conhecimentos em QA Automation, Engenharia de Prompt e desenvolvimento assistido por IA.**
+Este projeto integra o front-end original da **Mercearia do QA** (HTML/CSS/JS puro) a um
+back-end real em **Node.js + Express**, seguindo à risca o prompt de especificação técnica
+que originou este projeto. O `localStorage` e o array de produtos hardcoded foram
+substituídos por uma API REST com autenticação, catálogo, carrinho e pedidos.
 
-Este projeto nasceu como um experimento prático para explorar como ferramentas de Inteligência Artificial podem auxiliar no desenvolvimento de aplicações e acelerar a criação de cenários para testes automatizados.
-
-Mais do que criar uma simples aplicação web, o objetivo foi entender na prática como um profissional de QA pode utilizar IAs como parceiras no processo de desenvolvimento, validação e automação de testes.
-
----
-
-# 🚀 Sobre o Projeto
-
-A **Mercearia do QA** é uma aplicação web que simula uma pequena plataforma de compras online, contendo funcionalidades de:
-
-* Login de usuários
-* Exibição de produtos
-* Adição de produtos ao carrinho
-* Persistência de dados utilizando LocalStorage
-* Cálculo de descontos
-* Finalização de compras
-* Devolução de produtos
-
-O projeto foi desenvolvido para servir como base para estudos de:
-
-* QA Automation
-* Testes End-to-End
-* Playwright
-* Cypress
-* Engenharia de Prompt
-* Desenvolvimento Assistido por IA
-
----
-
-# 🤖 QA Automation com Inteligência Artificial
-
-A evolução das IAs está transformando a forma como desenvolvemos software e criamos automações.
-
-Durante a construção deste projeto foram explorados conceitos como:
-
-### Geração de Código Assistida por IA
-
-Utilização do Codex para:
-
-* Estruturar funcionalidades
-* Criar componentes da aplicação
-* Sugerir melhorias
-* Acelerar o desenvolvimento
-
-### Engenharia de Prompt
-
-Prática de elaboração de prompts para:
-
-* Construção de regras de negócio
-* Geração de cenários de teste
-* Refatoração de código
-* Criação de documentação
-
-### Mentalidade de QA Moderno
-
-O objetivo não foi apenas gerar código, mas entender:
-
-* Como validar respostas da IA
-* Como revisar código gerado
-* Como identificar riscos
-* Como transformar requisitos em cenários de teste
-
-A IA gera código.
-
-O QA garante a qualidade.
-
----
-
-# 🎯 Objetivos do Projeto
-
-* Aprender a utilizar IAs no dia a dia de QA
-* Explorar o potencial do Codex
-* Criar uma aplicação com regras de negócio reais
-* Servir como ambiente para automações futuras
-* Desenvolver pensamento crítico sobre código gerado por IA
-
----
-
-# 🛠️ Tecnologias Utilizadas
-
-### Front-End
-
-* HTML5
-* CSS3
-* JavaScript (Vanilla JS)
-
-### Armazenamento
-
-* LocalStorage
-
-### Ferramentas de IA
-
-* Codex
-
-### Futuras Implementações
-
-* Playwright
-* Cypress
-* GitHub Actions
-* Relatórios Automatizados
-* Testes de API
-
----
-
-# 📂 Estrutura do Projeto
-
-```text
-Mercearia-do-QA
-│
-├── index.html
-├── dashboard.html
-├── carrinho.html
-│
-├── styles.css
-├── script.js
-│
-└── README.md
-```
-
----
-
-# 🔐 Funcionalidades
-
-## Login
-
-O usuário pode acessar a aplicação utilizando credenciais válidas.
-
-### Cenários possíveis
-
-* Login com sucesso
-* Login com e-mail inválido
-* Login com senha inválida
-* Campos obrigatórios
-
----
-
-## Dashboard
-
-Exibição dos produtos disponíveis para compra.
-
-### Funcionalidades
-
-* Visualização de produtos
-* Organização por categorias
-* Adição ao carrinho
-
----
-
-## Carrinho
-
-Gerenciamento dos produtos adicionados.
-
-### Funcionalidades
-
-* Listagem de itens
-* Cálculo do valor total
-* Aplicação de descontos
-* Finalização da compra
-* Devolução dos produtos
-
----
-
-# 📋 Regras de Negócio
-
-## Desconto por Categoria
-
-A aplicação calcula descontos de acordo com o valor acumulado por categoria de produtos.
-
-Exemplo:
-
-```text
-Categoria: Hortifruti
-
-Valor total: R$ 200,00
-
-Desconto aplicado:
-10%
-```
-
----
-
-## Persistência de Dados
-
-Os dados do carrinho são armazenados utilizando:
-
-```javascript
-localStorage
-```
-
-Isso permite manter as informações mesmo após atualização da página.
-
----
-
-# 🧪 Possibilidades de Automação
-
-Este projeto foi estruturado para permitir a criação de automações utilizando Playwright ou Cypress.
-
-## Fluxos Automatizáveis
-
-### Login
-
-* Login válido
-* Login inválido
-* Validação de mensagens de erro
-
-### Dashboard
-
-* Exibição de produtos
-* Adição ao carrinho
-
-### Carrinho
-
-* Validação de itens
-* Validação de totais
-* Validação de descontos
-* Finalização da compra
-
----
-
-# 📈 Evoluções Futuras
-
-* [ ] Implementar API própria
-* [ ] Integração com banco de dados
-* [ ] Controle de quantidade por produto
-* [ ] Remoção individual de itens
-* [ ] Testes End-to-End com Playwright
-* [ ] Integração contínua com GitHub Actions
-* [ ] Relatórios automatizados
-* [ ] Dockerização da aplicação
-* [ ] Pipeline de CI/CD
-
----
-
-# 💡 Aprendizados
-
-Durante a construção deste projeto foi possível desenvolver conhecimentos em:
-
-* Engenharia de Prompt
-* Desenvolvimento assistido por IA
-* Estruturação de regras de negócio
-* Boas práticas de QA
-* Pensamento crítico sobre código gerado por IA
-* Planejamento de cenários de teste
-
----
-
-# 🤝 Contribuições
-
-Sugestões, melhorias e feedbacks são sempre bem-vindos.
-
-Caso queira contribuir:
+## Como rodar localmente
 
 ```bash
-git clone https://github.com/Narbona836/Mercearia-do-QA-.git
+npm install
+cp .env.example .env
+npm start
 ```
 
----
+Acesse **http://localhost:3000** — o próprio servidor Express já serve o front-end
+(pasta `public/`) e a API (`/api/*`) na mesma origem, então não há problema de CORS
+no navegador.
 
-# 👨‍💻 Autor
+Fluxo de uso: abra `index.html`, faça login com qualquer e-mail `@gmail.com` e uma
+senha com letra + número (ex: `senha123`). Como não existe tela de cadastro no front
+original, o próprio front tenta o login e, se a conta ainda não existir, cadastra
+automaticamente com esses mesmos dados antes de logar — preservando a experiência
+original de "qualquer gmail válido entra", mas agora com conta real e persistida no
+back-end (senha com hash bcrypt).
 
-**Willian Narbona Aquino**
+## Como rodar os testes
 
-QA Automation Engineer em constante evolução, explorando o uso de Inteligência Artificial para aumentar produtividade, qualidade de software e eficiência na automação de testes.
+```bash
+npm test
+```
 
-📌 Foco em:
+19 testes automatizados (Jest + Supertest), cobrindo:
+- Regra de desconto por categoria (casos de borda: R$99, R$100, R$100,01, R$200, teto de 50%).
+- Registro/login (senha inválida, e-mail duplicado, e-mail case-insensitive, credenciais erradas).
+- Checkout com carrinho vazio vs. populado, imutabilidade do preço vindo do cliente, devolução estruturada.
 
-* Playwright
-* Cypress
-* Testes de API
-* Java
-* Qualidade de Software
-* Inteligência Artificial aplicada a QA
+## Estrutura de pastas
 
----
+```text
+mercearia-app/
+├── server.js                  # ponto de entrada
+├── src/
+│   ├── app.js                 # configuração do Express (API + estáticos)
+│   ├── data/products.js       # catálogo (mesmo do script.js original, com IDs)
+│   ├── db.js                  # persistência em memória (ver nota abaixo)
+│   ├── middlewares/authMiddleware.js
+│   ├── services/              # regras de negócio (discount, auth, cart, order)
+│   ├── repository/            # acesso a dados (users, cart, orders)
+│   ├── controllers/           # tradução HTTP <-> services
+│   └── routes/                # definição das rotas Express
+├── public/                    # front-end original integrado (consome a API)
+│   ├── index.html / dashboard.html / carrinho.html
+│   ├── styles.css
+│   └── script.js              # reescrito para usar fetch() em vez de localStorage
+└── tests/                     # Jest + Supertest
+```
 
-## ⭐ Consideração Final
+### Nota sobre persistência
 
-Este projeto não tem como objetivo substituir o conhecimento técnico humano através da IA.
+O prompt original pedia SQLite via `better-sqlite3` "ou em memória caso SQLite não
+esteja disponível". Como o ambiente de execução usado para construir e testar este
+projeto não tinha acesso de rede liberado para compilar o binário nativo do
+`better-sqlite3`, foi usado o fallback em memória (`src/db.js`), isolado em um único
+arquivo. Para produção, basta reimplementar as funções desse arquivo com
+`better-sqlite3` (mesma assinatura) — nenhuma outra camada do projeto precisa mudar.
 
-Seu propósito é demonstrar como um profissional de QA pode utilizar Inteligência Artificial como uma ferramenta estratégica para acelerar o aprendizado, aumentar a produtividade e continuar sendo responsável pela análise crítica e garantia da qualidade do software.
+## Rotas da API
+
+### Autenticação (`/api/auth`) — pública
+
+| Método | Rota | Body | Retorno |
+|---|---|---|---|
+| POST | `/api/auth/register` | `{ nome, email, senha }` | `201 { user }` / `400` senha inválida / `409` e-mail duplicado |
+| POST | `/api/auth/login` | `{ email, senha }` | `200 { token, user }` / `401` credenciais inválidas |
+
+### Produtos (`/api/products`) — pública
+
+| Método | Rota | Retorno |
+|---|---|---|
+| GET | `/api/products` | `200 { sections: [...] }` |
+| GET | `/api/products/:id` | `200 { product }` / `404` |
+
+### Carrinho (`/api/cart`) — protegida (`Authorization: Bearer <token>`)
+
+| Método | Rota | Body | Retorno |
+|---|---|---|---|
+| GET | `/api/cart` | — | `200 { items, totals }` |
+| POST | `/api/cart/items` | `{ productId, quantity }` | `201 { items, totals }` / `400` produto inválido |
+| PATCH | `/api/cart/items/:itemId` | `{ quantity }` | `200 { items, totals }` / `404` item não encontrado |
+| DELETE | `/api/cart/items/:itemId` | — | `200 { items, totals }` / `404` |
+| DELETE | `/api/cart` | — | `200 { items, totals }` (esvazia tudo) |
+
+### Pedidos (`/api/orders`) — protegida
+
+| Método | Rota | Body | Retorno |
+|---|---|---|---|
+| POST | `/api/orders/checkout` | — | `201 { order }` / `400` carrinho vazio |
+| POST | `/api/orders/return` | `{ orderId?, itemId?, reason? }` | `201 { return }` |
+| GET | `/api/orders` | — | `200 { orders }` |
+
+Todas as respostas de erro seguem o formato `{ "error": "mensagem em português" }`,
+com os códigos HTTP `400` (payload inválido), `401` (sem token / token inválido /
+credenciais inválidas), `404` (recurso não encontrado) e `409` (e-mail duplicado).
+
+## O que mudou no front-end original
+
+- `script.js` foi reescrito para chamar a API (`fetch`) em vez de usar `localStorage`
+  e o array de produtos hardcoded — os IDs, classes e estrutura do HTML/CSS
+  originais foram mantidos intactos.
+- O token JWT fica em `localStorage` (`merceariaQaToken`) apenas como credencial de
+  sessão; os dados reais (carrinho, pedidos, catálogo) vivem no servidor.
+- `dashboard.html` e `carrinho.html` agora exigem token válido — se não houver
+  sessão, o usuário é redirecionado para `index.html` (corrige a falha do front
+  original, que permitia acessar essas páginas digitando a URL diretamente).
+- O botão "Sair" limpa o token local antes de navegar para `index.html`.
+- Cada item do carrinho ganhou um pequeno botão "✕" para remoção individual
+  (usando `DELETE /api/cart/items/:itemId`), já que o back-end passou a suportar
+  essa operação.
+- "Finalizar compra" e "Devolver produtos" agora chamam endpoints distintos
+  (`/orders/checkout` e `/orders/return`) que produzem registros diferentes no
+  servidor, em vez de ambos apenas zerarem o carrinho como no código original.
